@@ -1,0 +1,1321 @@
+{
+  "addresses": {
+    "0x01bb092c2e4fef1d68ef1ca66e9b1db29f0cf7b7": {
+      "abstraction": "unifiedAccount",
+      "address": "0x01bb092c2e4fef1d68ef1ca66e9b1db29f0cf7b7",
+      "coverageStart": 1736700487077,
+      "failStreak": 0,
+      "id": 0,
+      "label": null,
+      "master": null,
+      "membership": [
+        [
+          1763683200000,
+          1795293358563,
+          0
+        ],
+        [
+          1795293358563,
+          null,
+          1
+        ]
+      ],
+      "metrics": {
+        "accountValue": 1499963.86842602,
+        "equitySource": "perp+spot",
+        "fillsPerDay": 7.0,
+        "fundingShare": 0.0472756220892261,
+        "hedgeRatio": 0.0,
+        "historyDays": 705.5249264699074,
+        "makerRatio": 0.8333333333333334,
+        "maxDrawdown": 0.215657827364791,
+        "medianHoldMinutes": 1807.7745416666667,
+        "nTrades": 134,
+        "pnlAllTime": 695188.09377,
+        "pnlMonth": 46696.665795,
+        "profitFactor": 2.328990689042063,
+        "profitFactorRobust": 1.95608459371392,
+        "roiAllTime": 0.6988380094,
+        "topWinShare": 0.16011489315207308,
+        "turnoverMonth": 1.248497666790541,
+        "winRate": 0.5970149253731343
+      },
+      "score": 0.363636,
+      "subAccounts": []
+    },
+    "0x1c9e242d85fc0e4376ad1ea56143b9fdf9f61017": {
+      "abstraction": "portfolioMargin",
+      "address": "0x1c9e242d85fc0e4376ad1ea56143b9fdf9f61017",
+      "coverageStart": 1737645767756,
+      "failStreak": 3,
+      "id": 17,
+      "label": null,
+      "master": null,
+      "membership": [
+        [
+          1796727594027,
+          1797002373729,
+          1
+        ]
+      ],
+      "metrics": {
+        "accountValue": 3388033.5225594197,
+        "equitySource": "perp+spot",
+        "fillsPerDay": 92.91666666666667,
+        "fundingShare": 0.003651060264884292,
+        "hedgeRatio": 0.0,
+        "historyDays": 694.5841778703704,
+        "makerRatio": 0.9587443946188341,
+        "maxDrawdown": 0.46322177022279504,
+        "medianHoldMinutes": 5299.6264083333335,
+        "nTrades": 54,
+        "pnlAllTime": 3564679.87811,
+        "pnlMonth": 434945.944489,
+        "profitFactor": 3.68662289310429,
+        "profitFactorRobust": 3.0445061241467504,
+        "roiAllTime": 1.9692775925,
+        "topWinShare": 0.17417479020124305,
+        "turnoverMonth": 4.865615897904943,
+        "winRate": 0.7037037037037037
+      },
+      "score": 0.556667,
+      "subAccounts": [
+        "0x869d8e3b263781e57a31ea44ae95b7a330c20472"
+      ]
+    },
+    "0x1d192873ace6daaad3a78ae3ea9a5c283fefd4b3": {
+      "abstraction": "unifiedAccount",
+      "address": "0x1d192873ace6daaad3a78ae3ea9a5c283fefd4b3",
+      "coverageStart": 1792256130282,
+      "failStreak": 1,
+      "id": 14,
+      "label": null,
+      "master": null,
+      "membership": [
+        [
+          1796457498718,
+          null,
+          1
+        ]
+      ],
+      "metrics": {
+        "accountValue": 1160662.947154,
+        "equitySource": "perp+spot",
+        "fillsPerDay": 7.230769230769231,
+        "fundingShare": 0.010435477853994391,
+        "hedgeRatio": 0.0,
+        "historyDays": 62.519796782407404,
+        "makerRatio": 0.0,
+        "maxDrawdown": 0.4301879272343886,
+        "medianHoldMinutes": 831.9250333333333,
+        "nTrades": 31,
+        "pnlAllTime": 821037.663524,
+        "pnlMonth": 141973.893524,
+        "profitFactor": 2.1134238461014854,
+        "profitFactorRobust": 1.328916667769108,
+        "roiAllTime": 2.1752715336,
+        "topWinShare": 0.3712020093742738,
+        "turnoverMonth": 54.62314551822084,
+        "winRate": 0.3548387096774194
+      },
+      "score": 0.309091,
+      "subAccounts": []
+    },
+    "0x21eaaee21905a7b9fbbb093caba2ee27fc1e9352": {
+      "abstraction": "unifiedAccount",
+      "address": "0x21eaaee21905a7b9fbbb093caba2ee27fc1e9352",
+      "coverageStart": 1762336854773,
+      "failStreak": 0,
+      "id": 1,
+      "label": null,
+      "master": null,
+      "membership": [
+        [
+          1763683200000,
+          1795293358563,
+          0
+        ],
+        [
+          1795293358563,
+          null,
+          1
+        ]
+      ],
+      "metrics": {
+        "accountValue": 1759169.2497149997,
+        "equitySource": "perp+spot",
+        "fillsPerDay": 21.294117647058822,
+        "fundingShare": 0.016965032238552575,
+        "hedgeRatio": 0.0,
+        "historyDays": 408.8077077662037,
+        "makerRatio": 0.9834254143646409,
+        "maxDrawdown": 0.28302962895108985,
+        "medianHoldMinutes": 1732.54125,
+        "nTrades": 67,
+        "pnlAllTime": 1621141.515399,
+        "pnlMonth": 363225.703254,
+        "profitFactor": 11.33761285787543,
+        "profitFactorRobust": 9.988421774292918,
+        "roiAllTime": 1.0078994046,
+        "topWinShare": 0.11900133656842261,
+        "turnoverMonth": 7.195765923063284,
+        "winRate": 0.9104477611940298
+      },
+      "score": 0.654545,
+      "subAccounts": [
+        "0x268543bf57a8f322eda939eb37d18dc7a98b522a"
+      ]
+    },
+    "0x29754d7a9f9f344327158e2d01508efa415bd558": {
+      "abstraction": "portfolioMargin",
+      "address": "0x29754d7a9f9f344327158e2d01508efa415bd558",
+      "coverageStart": 1718124415115,
+      "failStreak": 3,
+      "id": 12,
+      "label": null,
+      "master": null,
+      "membership": [
+        [
+          1796346705821,
+          1797087219673,
+          1
+        ]
+      ],
+      "metrics": {
+        "accountValue": 484709.65253145,
+        "equitySource": "perp+spot",
+        "fillsPerDay": 7.0588235294117645,
+        "fundingShare": 0.022292771205765494,
+        "hedgeRatio": 0.9855713318434566,
+        "historyDays": 920.5257593634259,
+        "makerRatio": 0.4666666666666667,
+        "maxDrawdown": 0.3254247461001062,
+        "medianHoldMinutes": 2815.160808333333,
+        "nTrades": 152,
+        "pnlAllTime": 426306.35152,
+        "pnlMonth": 43356.870772,
+        "profitFactor": 1.9470502112221084,
+        "profitFactorRobust": 1.5867079355643097,
+        "roiAllTime": 0.2926311009,
+        "topWinShare": 0.1850708695548341,
+        "turnoverMonth": 5.746409846499344,
+        "winRate": 0.7171052631578947
+      },
+      "score": 0.275,
+      "subAccounts": []
+    },
+    "0x3ed46593ed1fd21f1ca11dd45541d51076957039": {
+      "abstraction": "unifiedAccount",
+      "address": "0x3ed46593ed1fd21f1ca11dd45541d51076957039",
+      "coverageStart": 1781807345591,
+      "failStreak": 3,
+      "id": 2,
+      "label": null,
+      "master": null,
+      "membership": [
+        [
+          1781807345591,
+          1795293358563,
+          0
+        ],
+        [
+          1795293358563,
+          1795852695729,
+          1
+        ],
+        [
+          1795937912762,
+          1796346705821,
+          1
+        ]
+      ],
+      "metrics": {
+        "accountValue": 692130.194644,
+        "equitySource": "perp+spot",
+        "fillsPerDay": 19.727272727272727,
+        "fundingShare": 0.008530240693102525,
+        "hedgeRatio": 0.0,
+        "historyDays": 183.4548047800926,
+        "makerRatio": 0.8894009216589862,
+        "maxDrawdown": 0.6722887372801726,
+        "medianHoldMinutes": 193.1918083333333,
+        "nTrades": 70,
+        "pnlAllTime": 908794.082243,
+        "pnlMonth": 418133.427373,
+        "profitFactor": 2.2161074332191184,
+        "profitFactorRobust": 1.220798445720234,
+        "roiAllTime": 0.6076352502,
+        "topWinShare": 0.4491248811223462,
+        "turnoverMonth": 183.4434185396374,
+        "winRate": 0.7142857142857143
+      },
+      "score": 0.435,
+      "subAccounts": [
+        "0xca5753992ffe380e22c05ffc3cc1503bec1bc97f"
+      ]
+    },
+    "0x67fcc46ed2a63971697dad2fc7bb0091fe89e51d": {
+      "abstraction": "unifiedAccount",
+      "address": "0x67fcc46ed2a63971697dad2fc7bb0091fe89e51d",
+      "coverageStart": 1791338589715,
+      "failStreak": 3,
+      "id": 19,
+      "label": null,
+      "master": null,
+      "membership": [
+        [
+          1797168854363,
+          1797487329432,
+          1
+        ]
+      ],
+      "metrics": {
+        "accountValue": 6849388.73068235,
+        "equitySource": "perp+spot",
+        "fillsPerDay": 221.9090909090909,
+        "fundingShare": 0.06933768349929788,
+        "hedgeRatio": 0.0,
+        "historyDays": 73.13947927083333,
+        "makerRatio": 1.0,
+        "maxDrawdown": 0.743978130709991,
+        "medianHoldMinutes": 9344.484033333334,
+        "nTrades": 23,
+        "pnlAllTime": 9575909.443048,
+        "pnlMonth": 1097895.853112,
+        "profitFactor": 23.91791577361287,
+        "profitFactorRobust": 12.12727011142778,
+        "roiAllTime": 1.0234569349,
+        "topWinShare": 0.49296292259683283,
+        "turnoverMonth": 3.1984890887945725,
+        "winRate": 0.7391304347826086
+      },
+      "score": 0.5375,
+      "subAccounts": [
+        "0x58379c2992da4c7bfcc7ccf4601de4be174155c0",
+        "0x6922cd6d7bca93a5ed9c2e94a710003ea6b37e7b"
+      ]
+    },
+    "0x885989fd94d30c150e6eaf897090509bce4f6aa8": {
+      "abstraction": "unifiedAccount",
+      "address": "0x885989fd94d30c150e6eaf897090509bce4f6aa8",
+      "coverageStart": 1740481131249,
+      "failStreak": 3,
+      "id": 11,
+      "label": "frikendelbroodjes",
+      "master": null,
+      "membership": [
+        [
+          1795937912762,
+          1797087219673,
+          1
+        ]
+      ],
+      "metrics": {
+        "accountValue": 1681538.57251324,
+        "equitySource": "perp+spot",
+        "fillsPerDay": 17.9,
+        "fundingShare": 0.002567417951482579,
+        "hedgeRatio": 0.0,
+        "historyDays": 661.7674707754629,
+        "makerRatio": 0.7821229050279329,
+        "maxDrawdown": 1.0,
+        "medianHoldMinutes": 144.70795,
+        "nTrades": 231,
+        "pnlAllTime": 3265295.2995669995,
+        "pnlMonth": 134137.514263,
+        "profitFactor": 1.9773085158409947,
+        "profitFactorRobust": 1.8065555806317652,
+        "roiAllTime": 2.5051482414,
+        "topWinShare": 0.08635624326768465,
+        "turnoverMonth": 13.49654856628114,
+        "winRate": 0.6147186147186147
+      },
+      "score": 0.421429,
+      "subAccounts": [
+        "0x0efc4cb211da945cc21bb754c319fe852981969f",
+        "0x3d2813a8a5dbaf4c3639612a4cf48eee98d7950d",
+        "0x59dcbad47ca4e91f8fdd0a7e4b2ba948f18e910b",
+        "0xdc5202b5b74cf48f0e5cbcd1114a9c7f61047bd6"
+      ]
+    },
+    "0x997f2f901ec568fcf1014c74f9ab4a3c6515a4c3": {
+      "abstraction": "unifiedAccount",
+      "address": "0x997f2f901ec568fcf1014c74f9ab4a3c6515a4c3",
+      "coverageStart": 1790856951184,
+      "failStreak": 0,
+      "id": 9,
+      "label": null,
+      "master": null,
+      "membership": [
+        [
+          1795596330615,
+          null,
+          1
+        ]
+      ],
+      "metrics": {
+        "accountValue": 627430.1405,
+        "equitySource": "perp+spot",
+        "fillsPerDay": 42.111111111111114,
+        "fundingShare": 0.00554578319058977,
+        "hedgeRatio": 0.0,
+        "historyDays": 78.71399930555556,
+        "makerRatio": 0.9595426561125769,
+        "maxDrawdown": 0.3378056480176004,
+        "medianHoldMinutes": 27309.5849,
+        "nTrades": 39,
+        "pnlAllTime": 1499237.666757,
+        "pnlMonth": 282810.988478,
+        "profitFactor": 4.0847135248378335,
+        "profitFactorRobust": 3.550388548814126,
+        "roiAllTime": 2.1410132353,
+        "topWinShare": 0.13081088129550542,
+        "turnoverMonth": 13.424853631174898,
+        "winRate": 0.7692307692307693
+      },
+      "score": 0.604545,
+      "subAccounts": []
+    },
+    "0xb45f5c538dd6573cae750d29b22117e45e0f9a6d": {
+      "abstraction": "unifiedAccount",
+      "address": "0xb45f5c538dd6573cae750d29b22117e45e0f9a6d",
+      "coverageStart": 1790857691076,
+      "failStreak": 0,
+      "id": 15,
+      "label": null,
+      "master": null,
+      "membership": [
+        [
+          1796457498718,
+          null,
+          1
+        ]
+      ],
+      "metrics": {
+        "accountValue": 723376.1401980001,
+        "equitySource": "perp+spot",
+        "fillsPerDay": 49.275862068965516,
+        "fundingShare": 0.01409720848306083,
+        "hedgeRatio": 0.0,
+        "historyDays": 78.70543574074074,
+        "makerRatio": 0.9440167949615116,
+        "maxDrawdown": 0.21014847571893294,
+        "medianHoldMinutes": 23020.719291666668,
+        "nTrades": 54,
+        "pnlAllTime": 920487.934515,
+        "pnlMonth": 110461.524691,
+        "profitFactor": 36.711066323840186,
+        "profitFactorRobust": 32.42020614992555,
+        "roiAllTime": 1.2692036749,
+        "topWinShare": 0.11688192699344592,
+        "turnoverMonth": 11.408093523434705,
+        "winRate": 0.8148148148148148
+      },
+      "score": 0.690909,
+      "subAccounts": []
+    },
+    "0xbc433ba7c34752448c5361e5ed3038628a1753b0": {
+      "abstraction": "unifiedAccount",
+      "address": "0xbc433ba7c34752448c5361e5ed3038628a1753b0",
+      "coverageStart": 1748222520759,
+      "failStreak": 0,
+      "id": 3,
+      "label": null,
+      "master": null,
+      "membership": [
+        [
+          1763683200000,
+          1795293358563,
+          0
+        ],
+        [
+          1795293358563,
+          null,
+          1
+        ]
+      ],
+      "metrics": {
+        "accountValue": 1494552.3415478403,
+        "equitySource": "perp+spot",
+        "fillsPerDay": 1.6666666666666667,
+        "fundingShare": 0.1017556946688902,
+        "hedgeRatio": 0.0,
+        "historyDays": 572.1680551504629,
+        "makerRatio": 0.0,
+        "maxDrawdown": 0.4471247650227147,
+        "medianHoldMinutes": 8436.99785,
+        "nTrades": 43,
+        "pnlAllTime": 1852690.25397,
+        "pnlMonth": 240143.507901,
+        "profitFactor": 3.0788348871483717,
+        "profitFactorRobust": 2.207508877292522,
+        "roiAllTime": 1.6907741316,
+        "topWinShare": 0.28300511128184447,
+        "turnoverMonth": 0.717627753932811,
+        "winRate": 0.5348837209302325
+      },
+      "score": 0.4,
+      "subAccounts": []
+    },
+    "0xc2ba3e0583f0ea1b9c81eee804c1e3dcd16d0b69": {
+      "abstraction": "unifiedAccount",
+      "address": "0xc2ba3e0583f0ea1b9c81eee804c1e3dcd16d0b69",
+      "coverageStart": 1790856520561,
+      "failStreak": 0,
+      "id": 10,
+      "label": null,
+      "master": null,
+      "membership": [
+        [
+          1795596330615,
+          null,
+          1
+        ]
+      ],
+      "metrics": {
+        "accountValue": 742155.182501,
+        "equitySource": "perp+spot",
+        "fillsPerDay": 33.111111111111114,
+        "fundingShare": 0.010958210736956235,
+        "hedgeRatio": 0.0,
+        "historyDays": 78.71898336805556,
+        "makerRatio": 0.9530201342281879,
+        "maxDrawdown": 0.3813256108233068,
+        "medianHoldMinutes": 34469.79185,
+        "nTrades": 40,
+        "pnlAllTime": 1991783.484907,
+        "pnlMonth": 406815.940337,
+        "profitFactor": 16.056574779368663,
+        "profitFactorRobust": 14.202598079982744,
+        "roiAllTime": 2.2502300578,
+        "topWinShare": 0.11546526733510583,
+        "turnoverMonth": 6.9849528538366235,
+        "winRate": 0.825
+      },
+      "score": 0.704545,
+      "subAccounts": []
+    },
+    "0xc3b972d8dd1d74e1b63d39c14a34757aec9d2507": {
+      "abstraction": "unifiedAccount",
+      "address": "0xc3b972d8dd1d74e1b63d39c14a34757aec9d2507",
+      "coverageStart": 1790017642013,
+      "failStreak": 3,
+      "id": 4,
+      "label": null,
+      "master": null,
+      "membership": [
+        [
+          1790017642013,
+          1795293358563,
+          0
+        ],
+        [
+          1795293358563,
+          1797087219673,
+          1
+        ]
+      ],
+      "metrics": {
+        "accountValue": 1047890.639026,
+        "equitySource": "perp+spot",
+        "fillsPerDay": 299.125,
+        "fundingShare": 0.04569926124218268,
+        "hedgeRatio": 0.0,
+        "historyDays": 87.43449877314815,
+        "makerRatio": 0.8416213957375679,
+        "maxDrawdown": 0.4689504775577782,
+        "medianHoldMinutes": 28634.85716666667,
+        "nTrades": 28,
+        "pnlAllTime": 378598.058715,
+        "pnlMonth": 93614.125879,
+        "profitFactor": 3.309880464100791,
+        "profitFactorRobust": 2.562659758797719,
+        "roiAllTime": 0.5608954858,
+        "topWinShare": 0.2257545894504297,
+        "turnoverMonth": 0.9706534461892097,
+        "winRate": 0.7857142857142857
+      },
+      "score": 0.435714,
+      "subAccounts": []
+    },
+    "0xce508465b243216fcf372d3146fd62e8f7a7b8e2": {
+      "abstraction": "default",
+      "address": "0xce508465b243216fcf372d3146fd62e8f7a7b8e2",
+      "coverageStart": 1776412544582,
+      "failStreak": 0,
+      "id": 5,
+      "label": null,
+      "master": null,
+      "membership": [
+        [
+          1776412544582,
+          1795293358563,
+          0
+        ],
+        [
+          1795293358563,
+          null,
+          1
+        ]
+      ],
+      "metrics": {
+        "accountValue": 1764701.768939,
+        "equitySource": "perp",
+        "fillsPerDay": 8.285714285714286,
+        "fundingShare": 0.13927618347862916,
+        "hedgeRatio": 0.0,
+        "historyDays": 245.89463127314815,
+        "makerRatio": 0.0,
+        "maxDrawdown": 0.10676541391676124,
+        "medianHoldMinutes": 4800.517433333333,
+        "nTrades": 65,
+        "pnlAllTime": 294577.368939,
+        "pnlMonth": -6039.617629,
+        "profitFactor": 2.1402052534617293,
+        "profitFactorRobust": 1.5527696817855936,
+        "roiAllTime": 0.1785038153,
+        "topWinShare": 0.27447627778969946,
+        "turnoverMonth": 0.7638851865663863,
+        "winRate": 0.5384615384615384
+      },
+      "score": 0.254545,
+      "subAccounts": []
+    },
+    "0xddfe74f671f6546f49a6d20909999cfe5f09ad78": {
+      "abstraction": "unifiedAccount",
+      "address": "0xddfe74f671f6546f49a6d20909999cfe5f09ad78",
+      "coverageStart": 1734427525797,
+      "failStreak": 0,
+      "id": 18,
+      "label": null,
+      "master": null,
+      "membership": [
+        [
+          1797087219673,
+          null,
+          1
+        ]
+      ],
+      "metrics": {
+        "accountValue": 287855.04375046,
+        "equitySource": "perp+spot",
+        "fillsPerDay": 9.75,
+        "fundingShare": 0.0006736301799636994,
+        "hedgeRatio": 0.0,
+        "historyDays": 731.8323486921296,
+        "makerRatio": 0.8589743589743589,
+        "maxDrawdown": 0.07640308410734374,
+        "medianHoldMinutes": 186.9186,
+        "nTrades": 90,
+        "pnlAllTime": 1060142.428652,
+        "pnlMonth": 1405.876685,
+        "profitFactor": 2.8562668354783676,
+        "profitFactorRobust": 2.4151827642451,
+        "roiAllTime": 1.2102728827,
+        "topWinShare": 0.15442677335130528,
+        "turnoverMonth": 1.0792494234331218,
+        "winRate": 0.7111111111111111
+      },
+      "score": 0.454545,
+      "subAccounts": []
+    },
+    "0xe78c669e99b4dd20291bef01f712f8ca17326b50": {
+      "abstraction": "default",
+      "address": "0xe78c669e99b4dd20291bef01f712f8ca17326b50",
+      "coverageStart": 1793047986475,
+      "failStreak": 0,
+      "id": 16,
+      "label": null,
+      "master": null,
+      "membership": [
+        [
+          1796457498718,
+          null,
+          1
+        ]
+      ],
+      "metrics": {
+        "accountValue": 1441920.842244,
+        "equitySource": "perp",
+        "fillsPerDay": 37.310344827586206,
+        "fundingShare": 0.07567336363849209,
+        "hedgeRatio": 0.0,
+        "historyDays": 53.35479454861111,
+        "makerRatio": 0.4417744916820702,
+        "maxDrawdown": 0.062308037592058226,
+        "medianHoldMinutes": 4740.054408333333,
+        "nTrades": 170,
+        "pnlAllTime": 253317.016838,
+        "pnlMonth": 214366.823039,
+        "profitFactor": 2.879222572551452,
+        "profitFactorRobust": 2.131446143715769,
+        "roiAllTime": 0.2028221067,
+        "topWinShare": 0.2597147007544587,
+        "turnoverMonth": 11.058723026143534,
+        "winRate": 0.7058823529411765
+      },
+      "score": 0.459091,
+      "subAccounts": []
+    },
+    "0xe867fbdad3291530e41530301ecb77693850c78e": {
+      "abstraction": "portfolioMargin",
+      "address": "0xe867fbdad3291530e41530301ecb77693850c78e",
+      "coverageStart": 1767280458669,
+      "failStreak": 0,
+      "id": 6,
+      "label": null,
+      "master": null,
+      "membership": [
+        [
+          1767280458669,
+          1795293358563,
+          0
+        ],
+        [
+          1795293358563,
+          null,
+          1
+        ]
+      ],
+      "metrics": {
+        "accountValue": 17145315.50679583,
+        "equitySource": "perp+spot",
+        "fillsPerDay": 65.73333333333333,
+        "fundingShare": 0.004161514056841559,
+        "hedgeRatio": 0.0,
+        "historyDays": 351.5900700810185,
+        "makerRatio": 0.8529411764705882,
+        "maxDrawdown": 0.3526396306908573,
+        "medianHoldMinutes": 335.09255833333333,
+        "nTrades": 106,
+        "pnlAllTime": 49804457.954734,
+        "pnlMonth": 417786.646756,
+        "profitFactor": 2.1796943939020093,
+        "profitFactorRobust": 1.7097511756467416,
+        "roiAllTime": 2.1115919907,
+        "topWinShare": 0.2156005078372444,
+        "turnoverMonth": 4.168567323924201,
+        "winRate": 0.6320754716981132
+      },
+      "score": 0.390909,
+      "subAccounts": []
+    },
+    "0xe9ec1d90652e13521623fb048f1c77883c597859": {
+      "abstraction": "unifiedAccount",
+      "address": "0xe9ec1d90652e13521623fb048f1c77883c597859",
+      "coverageStart": 1787667967121,
+      "failStreak": 0,
+      "id": 7,
+      "label": null,
+      "master": null,
+      "membership": [
+        [
+          1787667967121,
+          1795293358563,
+          0
+        ],
+        [
+          1795293358563,
+          1797087219673,
+          1
+        ],
+        [
+          1797657840724,
+          null,
+          1
+        ]
+      ],
+      "metrics": {
+        "accountValue": 1418380.97678,
+        "equitySource": "perp+spot",
+        "fillsPerDay": 18.952380952380953,
+        "fundingShare": 0.0032572430292896535,
+        "hedgeRatio": 0.0,
+        "historyDays": 115.62353707175926,
+        "makerRatio": 0.9723618090452262,
+        "maxDrawdown": 0.23965518175532424,
+        "medianHoldMinutes": 163.22490833333333,
+        "nTrades": 78,
+        "pnlAllTime": 532291.7658919999,
+        "pnlMonth": 206984.756823,
+        "profitFactor": 3.90576842598009,
+        "profitFactorRobust": 3.420689736370629,
+        "roiAllTime": 0.2042261822,
+        "topWinShare": 0.12419545572206782,
+        "turnoverMonth": 28.772449439252412,
+        "winRate": 0.6794871794871795
+      },
+      "score": 0.422727,
+      "subAccounts": [
+        "0x5494ac601f0e61bdb4db6c84775ba4ee2a3618cf"
+      ]
+    },
+    "0xf2f79c84483b18f23404c2936977e1d86ce5e177": {
+      "abstraction": "unifiedAccount",
+      "address": "0xf2f79c84483b18f23404c2936977e1d86ce5e177",
+      "coverageStart": 1770650622929,
+      "failStreak": 3,
+      "id": 8,
+      "label": null,
+      "master": null,
+      "membership": [
+        [
+          1770650622929,
+          1795293358563,
+          0
+        ],
+        [
+          1795293358563,
+          1795937912762,
+          1
+        ]
+      ],
+      "metrics": {
+        "accountValue": 228228.59657181,
+        "equitySource": "perp+spot",
+        "fillsPerDay": 0.0,
+        "fundingShare": 0.0060708683592126805,
+        "hedgeRatio": 0.0,
+        "historyDays": 312.58353929398146,
+        "makerRatio": 0.0,
+        "maxDrawdown": 0.4997920067328534,
+        "medianHoldMinutes": 166.99384166666667,
+        "nTrades": 60,
+        "pnlAllTime": 709465.448623,
+        "pnlMonth": 9860.744528,
+        "profitFactor": 2.9509062873813368,
+        "profitFactorRobust": 1.6477981039447676,
+        "roiAllTime": 0.2623458266,
+        "topWinShare": 0.44159592224562316,
+        "turnoverMonth": 2.7249396847792564,
+        "winRate": 0.7
+      },
+      "score": 0.377778,
+      "subAccounts": [
+        "0x06535219e782119ef56b3fe0d70eb283b30a033c"
+      ]
+    },
+    "0xf34d9cf4829ce1d301ea29f92450c47cdd8e25c2": {
+      "abstraction": "portfolioMargin",
+      "address": "0xf34d9cf4829ce1d301ea29f92450c47cdd8e25c2",
+      "coverageStart": 1793722886072,
+      "failStreak": 0,
+      "id": 13,
+      "label": null,
+      "master": null,
+      "membership": [
+        [
+          1796346705821,
+          1797087219673,
+          1
+        ],
+        [
+          1797168854363,
+          null,
+          1
+        ]
+      ],
+      "metrics": {
+        "accountValue": 1977772.05945781,
+        "equitySource": "perp+spot",
+        "fillsPerDay": 473.2142857142857,
+        "fundingShare": 0.00046768487200317697,
+        "hedgeRatio": 0.0,
+        "historyDays": 45.54345662037037,
+        "makerRatio": 0.9975849056603774,
+        "maxDrawdown": 0.03161299991197381,
+        "medianHoldMinutes": 13.678783333333334,
+        "nTrades": 49,
+        "pnlAllTime": 298539.126147,
+        "pnlMonth": 47858.538547,
+        "profitFactor": 9.337991715592977,
+        "profitFactorRobust": 7.839477100336998,
+        "roiAllTime": 0.1583498855,
+        "topWinShare": 0.16047504226778195,
+        "turnoverMonth": 16.780042422632853,
+        "winRate": 0.9795918367346939
+      },
+      "score": 0.6,
+      "subAccounts": [
+        "0x5bf69cb83439d4c0e6692081d81cce887cdc2de8",
+        "0x6df380c91ca7ec15b1a9cedfcbe751bfc274ca39",
+        "0xa8c95b2a60e1cbe00d8f5bd4e8b8c0b5a9e29102",
+        "0xaf02d8f7c05469a638201ab8b640427d2fd1838f"
+      ]
+    }
+  },
+  "coinBackfillQueue": [],
+  "coins": [
+    {
+      "coin": "BTC",
+      "pinned": true,
+      "trackedFrom": 1763683200000,
+      "trackedTo": null
+    },
+    {
+      "coin": "ETH",
+      "pinned": true,
+      "trackedFrom": 1763683200000,
+      "trackedTo": null
+    },
+    {
+      "coin": "SOL",
+      "pinned": true,
+      "trackedFrom": 1763683200000,
+      "trackedTo": null
+    },
+    {
+      "coin": "HYPE",
+      "pinned": true,
+      "trackedFrom": 1763683200000,
+      "trackedTo": null
+    },
+    {
+      "coin": "VVV",
+      "pinned": false,
+      "trackedFrom": 1763683200000,
+      "trackedTo": null
+    },
+    {
+      "coin": "ZEC",
+      "pinned": false,
+      "trackedFrom": 1763683200000,
+      "trackedTo": null
+    },
+    {
+      "coin": "GRASS",
+      "pinned": false,
+      "trackedFrom": 1763683200000,
+      "trackedTo": null
+    },
+    {
+      "coin": "kBONK",
+      "pinned": false,
+      "trackedFrom": 1763683200000,
+      "trackedTo": 1796515200000
+    },
+    {
+      "coin": "ZRO",
+      "pinned": false,
+      "trackedFrom": 1763683200000,
+      "trackedTo": null
+    },
+    {
+      "coin": "PONS",
+      "pinned": false,
+      "trackedFrom": 1763683200000,
+      "trackedTo": 1797379200000
+    },
+    {
+      "coin": "STRK",
+      "pinned": false,
+      "trackedFrom": 1763683200000,
+      "trackedTo": null
+    },
+    {
+      "coin": "PUMP",
+      "pinned": false,
+      "trackedFrom": 1763683200000,
+      "trackedTo": null
+    },
+    {
+      "coin": "BNB",
+      "pinned": false,
+      "trackedFrom": 1763683200000,
+      "trackedTo": null
+    },
+    {
+      "coin": "ETHFI",
+      "pinned": false,
+      "trackedFrom": 1763683200000,
+      "trackedTo": null
+    },
+    {
+      "coin": "NEAR",
+      "pinned": false,
+      "trackedFrom": 1763683200000,
+      "trackedTo": null
+    },
+    {
+      "coin": "LIT",
+      "pinned": false,
+      "trackedFrom": 1763683200000,
+      "trackedTo": null
+    },
+    {
+      "coin": "XPL",
+      "pinned": false,
+      "trackedFrom": 1763683200000,
+      "trackedTo": 1796515200000
+    },
+    {
+      "coin": "MEGA",
+      "pinned": false,
+      "trackedFrom": 1763683200000,
+      "trackedTo": 1796169600000
+    },
+    {
+      "coin": "FARTCOIN",
+      "pinned": false,
+      "trackedFrom": 1763683200000,
+      "trackedTo": 1796515200000
+    },
+    {
+      "coin": "ENA",
+      "pinned": false,
+      "trackedFrom": 1763683200000,
+      "trackedTo": null
+    },
+    {
+      "coin": "ASTER",
+      "pinned": false,
+      "trackedFrom": 1763683200000,
+      "trackedTo": null
+    },
+    {
+      "coin": "CRV",
+      "pinned": false,
+      "trackedFrom": 1763683200000,
+      "trackedTo": 1795737600000
+    },
+    {
+      "coin": "WLFI",
+      "pinned": false,
+      "trackedFrom": 1763683200000,
+      "trackedTo": 1795651200000
+    },
+    {
+      "coin": "PAXG",
+      "pinned": false,
+      "trackedFrom": 1763683200000,
+      "trackedTo": 1795651200000
+    },
+    {
+      "coin": "ONDO",
+      "pinned": false,
+      "trackedFrom": 1795651200000,
+      "trackedTo": null
+    },
+    {
+      "coin": "SUI",
+      "pinned": false,
+      "trackedFrom": 1795651200000,
+      "trackedTo": null
+    },
+    {
+      "coin": "PENDLE",
+      "pinned": false,
+      "trackedFrom": 1795651200000,
+      "trackedTo": null
+    },
+    {
+      "coin": "MORPHO",
+      "pinned": false,
+      "trackedFrom": 1795651200000,
+      "trackedTo": null
+    },
+    {
+      "coin": "TIA",
+      "pinned": false,
+      "trackedFrom": 1795651200000,
+      "trackedTo": null
+    },
+    {
+      "coin": "STX",
+      "pinned": false,
+      "trackedFrom": 1795651200000,
+      "trackedTo": null
+    },
+    {
+      "coin": "AAVE",
+      "pinned": false,
+      "trackedFrom": 1795651200000,
+      "trackedTo": null
+    },
+    {
+      "coin": "DASH",
+      "pinned": false,
+      "trackedFrom": 1795651200000,
+      "trackedTo": null
+    },
+    {
+      "coin": "SKY",
+      "pinned": false,
+      "trackedFrom": 1795651200000,
+      "trackedTo": 1796947200000
+    },
+    {
+      "coin": "kPEPE",
+      "pinned": false,
+      "trackedFrom": 1795651200000,
+      "trackedTo": null
+    },
+    {
+      "coin": "PAXG",
+      "pinned": false,
+      "trackedFrom": 1795737600000,
+      "trackedTo": 1796169600000
+    },
+    {
+      "coin": "UNI",
+      "pinned": false,
+      "trackedFrom": 1796169600000,
+      "trackedTo": null
+    },
+    {
+      "coin": "INJ",
+      "pinned": false,
+      "trackedFrom": 1796169600000,
+      "trackedTo": null
+    },
+    {
+      "coin": "DOGE",
+      "pinned": false,
+      "trackedFrom": 1796515200000,
+      "trackedTo": null
+    },
+    {
+      "coin": "XMR",
+      "pinned": false,
+      "trackedFrom": 1796515200000,
+      "trackedTo": null
+    },
+    {
+      "coin": "HBAR",
+      "pinned": false,
+      "trackedFrom": 1796515200000,
+      "trackedTo": null
+    },
+    {
+      "coin": "PAXG",
+      "pinned": false,
+      "trackedFrom": 1796947200000,
+      "trackedTo": null
+    },
+    {
+      "coin": "LTC",
+      "pinned": false,
+      "trackedFrom": 1797379200000,
+      "trackedTo": null
+    }
+  ],
+  "criteria": {
+    "current": {
+      "effectiveFrom": 1795292655638,
+      "gates": [
+        {
+          "description": "Hyperliquid userRole values rejected immediately before calling additional Stage 2 endpoints.",
+          "key": "excludeRoles",
+          "label": "Excluded account roles",
+          "op": "not_in",
+          "unit": "role",
+          "value": [
+            "vault",
+            "agent",
+            "missing"
+          ]
+        },
+        {
+          "description": "Maximum average aggregated (aggregateByTime=true) main-perp fills per active UTC day over the last 30 days.",
+          "key": "hft.fillsPerDay",
+          "label": "Max fills per day",
+          "op": "<=",
+          "unit": "count",
+          "value": 500.0
+        },
+        {
+          "description": "Minimum median holding duration in minutes across completed main-perp round-trip trades.",
+          "key": "hft.medianHoldMinutes",
+          "label": "Min median hold duration",
+          "op": ">=",
+          "unit": "minutes",
+          "value": 5.0
+        },
+        {
+          "description": "Minimum day span covered when userFillsByTime hits the 10,000-fill rolling cap.",
+          "key": "hft.minTruncatedSpanDays",
+          "label": "Min 10k-fill span days",
+          "op": ">=",
+          "unit": "days",
+          "value": 7.0
+        },
+        {
+          "description": "Maker fill ratio paired with mm.turnoverMonth to exclude high-turnover market makers.",
+          "key": "mm.makerRatio",
+          "label": "Max MM maker ratio",
+          "op": "<=",
+          "unit": "ratio",
+          "value": 0.9
+        },
+        {
+          "description": "Monthly turnover threshold paired with mm.makerRatio to exclude market makers.",
+          "key": "mm.turnoverMonth",
+          "label": "Max MM monthly turnover",
+          "op": "<=",
+          "unit": "x",
+          "value": 30.0
+        },
+        {
+          "description": "Maximum ratio of |net main-perp userFunding| to max(|pnlAllTime|, 1.0).",
+          "key": "funding.maxShare",
+          "label": "Max funding PnL share",
+          "op": "<=",
+          "unit": "ratio",
+          "value": 0.5
+        },
+        {
+          "description": "Maximum notional-weighted spot token coverage ratio across open perp short positions.",
+          "key": "hedge.maxRatio",
+          "label": "Max spot-perp hedge ratio",
+          "op": "<=",
+          "unit": "ratio",
+          "value": 0.8
+        },
+        {
+          "description": "Minimum completed main-perp round-trip trades closed within the last 90 UTC days.",
+          "key": "passive.minRecentTrades90d",
+          "label": "Min trades in 90 days",
+          "op": ">=",
+          "unit": "count",
+          "value": 5
+        },
+        {
+          "description": "Minimum completed main-perp round-trip trades required for statistical validity.",
+          "key": "sample.minTrades",
+          "label": "Min total trades",
+          "op": ">=",
+          "unit": "count",
+          "value": 20
+        },
+        {
+          "description": "Minimum elapsed calendar days since the earliest available main-perp fill.",
+          "key": "sample.minHistoryDays",
+          "label": "Min history days",
+          "op": ">=",
+          "unit": "days",
+          "value": 30.0
+        },
+        {
+          "description": "Maximum peak-to-trough perpAllTime PnL drawdown relative to peak accountValue.",
+          "key": "mdd.maxDrawdown",
+          "label": "Max drawdown",
+          "op": "<=",
+          "unit": "ratio",
+          "value": 0.45
+        },
+        {
+          "description": "Minimum profit factor after removing the single largest winning trade (null/zero-loss passes).",
+          "key": "pf.minRobust",
+          "label": "Min robust profit factor",
+          "op": ">=",
+          "unit": "ratio",
+          "value": 1.5
+        },
+        {
+          "description": "Maximum share of total gross winning PnL attributable to a single trade.",
+          "key": "lucky.maxTopWinShare",
+          "label": "Max top win share",
+          "op": "<=",
+          "unit": "ratio",
+          "value": 0.5
+        }
+      ],
+      "hash": "sha256:a32d85a12385196be288f42d78998fe2cdda9f8dd4aa1bf5a42e339eae2c6f4b",
+      "membership": {
+        "excludeVaults": true,
+        "exitAfterFailedDays": 3,
+        "subaccounts": "merge_after_filter"
+      },
+      "scope": {
+        "hip3": false,
+        "perpDex": "main",
+        "spot": false
+      },
+      "stage1": [
+        {
+          "description": "Minimum account equity in USD required from leaderboard or subaccount evaluation to enter Stage 2.",
+          "key": "minAccountValue",
+          "label": "Min account value",
+          "op": ">=",
+          "unit": "USD",
+          "value": 1000000.0
+        },
+        {
+          "description": "Leaderboard all-time PnL must be strictly positive (> 0 USD).",
+          "key": "minPnlAllTime",
+          "label": "Min all-time PnL",
+          "op": ">",
+          "unit": "USD",
+          "value": 0.0
+        },
+        {
+          "description": "Leaderboard monthly PnL divided by accountValue must exceed -0.20.",
+          "key": "minPnlMonthRatio",
+          "label": "Min monthly PnL / AV ratio",
+          "op": ">",
+          "unit": "ratio",
+          "value": -0.2
+        },
+        {
+          "description": "Maximum leaderboard monthly volume divided by accountValue to pre-exclude market makers.",
+          "key": "maxTurnoverMonth",
+          "label": "Max monthly turnover",
+          "op": "<=",
+          "unit": "x",
+          "value": 150.0
+        }
+      ],
+      "stats": {
+        "candidates": 1602,
+        "passed": 12,
+        "rejectedBy": {
+          "hedge": 51,
+          "hft": 942,
+          "lucky": 325,
+          "mdd": 623,
+          "mm": 38,
+          "passive": 1291,
+          "pf": 1392,
+          "role": 11,
+          "sample": 1251
+        }
+      },
+      "version": 1
+    },
+    "history": [],
+    "schemaVersion": 1
+  },
+  "dynamicCoinSticky": {
+    "AAVE": 0,
+    "ASTER": 18,
+    "BNB": 9,
+    "DASH": 5,
+    "DOGE": 0,
+    "ENA": 0,
+    "ETHFI": 0,
+    "GRASS": 0,
+    "HBAR": 0,
+    "INJ": 7,
+    "LIT": 0,
+    "LTC": 0,
+    "MORPHO": 0,
+    "NEAR": 24,
+    "ONDO": 0,
+    "PAXG": 0,
+    "PENDLE": 0,
+    "PUMP": 0,
+    "STRK": 0,
+    "STX": 11,
+    "SUI": 0,
+    "TIA": 7,
+    "UNI": 0,
+    "VVV": 0,
+    "XMR": 0,
+    "ZEC": 0,
+    "ZRO": 13,
+    "kPEPE": 0
+  },
+  "lastCoinUpdateDate": "2026-12-19",
+  "launchedAt": 1795293358563,
+  "nextAddrId": 20
+}
